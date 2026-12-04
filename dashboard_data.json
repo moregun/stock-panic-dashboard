@@ -1,12 +1,12 @@
 {
-  "indexDrop": -0.15,
-  "volumeRatio": 0.94,
-  "dropRatio": 33.5,
-  "pePercentile": 0.6612,
+  "indexDrop": -1.33,
+  "volumeRatio": 1.09,
+  "dropRatio": 91.3,
+  "pePercentile": 0.6446,
   "panicLevel": 0,
-  "indexClose": 4076.09,
-  "updateTime": "2026-12-03 09:20",
-  "tradeDate": "20261202",
+  "indexClose": 4005.79,
+  "updateTime": "2026-12-04 16:19",
+  "tradeDate": "20261204",
   "alertHistory": [
     {
       "date": "20241009",
